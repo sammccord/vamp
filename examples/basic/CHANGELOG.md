@@ -1,5 +1,13 @@
 # basic
 
+## 0.0.1-beta.16
+
+### Patch Changes
+
+- Updated dependencies [165221f]
+  - @vampgg/utils@1.0.0-beta.10
+  - @vampgg/worker@1.0.0-beta.15
+
 ## 0.0.1-beta.15
 
 ### Patch Changes

@@ -27,6 +27,7 @@
     "extension-router-tabless-reply-and-listener",
     "optional-peer-deps",
     "solid-2-migration",
+    "tseep-ee-safe-import",
     "typed-behavior-handlers",
     "vec-builtins",
     "worker-lobby-status",
