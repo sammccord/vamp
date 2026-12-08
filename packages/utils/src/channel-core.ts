@@ -17,7 +17,7 @@ import {
   TempoVersion,
 } from "@tempojs/common";
 import type { BebopRecord } from "bebop";
-import { EventEmitter } from "tseep";
+import { EventEmitter } from "tseep/lib/ee-safe";
 import { Message } from "./bebop";
 import { createDuplexIterator } from "./create-duplex-iterator";
 import { createEventIterator } from "./create-event-iterator";
